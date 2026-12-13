@@ -2,6 +2,8 @@
 
 面向 **OPPO 健康** 的 **libxposed API 102** 模块，用于接入第三方体脂秤与标准 BLE FTMS 有氧器材，并增强 Health Connect 数据同步粒度。
 
+> 源码与问题反馈：[HomoLand/OHealthConnect](https://github.com/HomoLand/OHealthConnect)
+
 ## 核心功能
 
 - **第三方体脂秤接入**：覆盖设备目录注入、实时称重与阻抗算脂、前台上秤自动唤起测量页、离线历史同步及云端待认领数据保护。`S200` / `S400` / `S400 Pro` / `S800` / `MS3001` 支持在配对弹窗切换 **小米运动健康**（本地离线数据库）与 **米家**（云端会话），凭证通过 Android Keystore AES-256-GCM 加密保存在宿主私有目录。
